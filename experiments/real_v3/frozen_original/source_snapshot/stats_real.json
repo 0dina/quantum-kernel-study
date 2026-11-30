@@ -1,0 +1,35 @@
+{
+  "phishing": {
+    "rows": 11055,
+    "features": 30,
+    "positives": 6157,
+    "duplicate_groups": 2614,
+    "conflicting_groups": 64,
+    "rows_in_conflicting_groups": 357,
+    "rows_removed_as_duplicate": 4977,
+    "kept": 5721,
+    "positives_kept": 2766
+  },
+  "naticus": {
+    "rows": 29332,
+    "features": 86,
+    "positives": 14700,
+    "duplicate_groups": 2048,
+    "conflicting_groups": 96,
+    "rows_in_conflicting_groups": 5624,
+    "rows_removed_as_duplicate": 16409,
+    "kept": 7299,
+    "positives_kept": 2528
+  },
+  "bodmas": {
+    "rows": 134435,
+    "features": 2381,
+    "positives": 57293,
+    "duplicate_groups": 7,
+    "conflicting_groups": 0,
+    "rows_in_conflicting_groups": 0,
+    "rows_removed_as_duplicate": 7,
+    "kept": 134428,
+    "positives_kept": 57290
+  }
+}

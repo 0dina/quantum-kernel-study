@@ -1,0 +1,38 @@
+{
+  "draft_version": "0.1.0-draft",
+  "packaged_on": "2026-11-30",
+  "manuscripts_included": false,
+  "real_run_id": "quantum_kernel_real_validation_v3_20261130",
+  "synthetic_run_id": "20261125T083736_461450Z_validation_0e2a32ba0d",
+  "original_synthetic_hash_index_sha256": "cde18023ca5e21740f1668c082d5ca3ccae8b32b01a14a49e9ae92fd7a6a8143",
+  "excluded": [
+    "Raw feature matrices and downloaded datasets",
+    "Synthetic per-block cached input matrices",
+    "Virtual environments and caches",
+    "Manuscripts and manuscript build files"
+  ],
+  "text_format": "English publication copies with relative source identifiers.",
+  "execution_records": "Original freeze manifests and per-condition predictions retain execution-time hashes. Published text hashes are listed separately.",
+  "public_real_text": {
+    "study.py": {
+      "execution_sha256": "50318237e2230f5353bbd99dfbb632c946f4bf212c6cda0816484ed2be2e74df",
+      "published_sha256": "342bce2293a8aa1e34c7aa4d649116e1fbc931faa3a9edf99b433ae324bd3483"
+    },
+    "summarize.py": {
+      "execution_sha256": "1f79fc92be8ba1b963781f2522ad1db78f0780efd2fe41ab5dd345245875894c",
+      "published_sha256": "6af9a4c6a6d8f4a71c867cedd80312c2452c046066b77b3105dca23813cf7f36"
+    },
+    "protocol.txt": {
+      "execution_sha256": "c633aa8d5885078c2aceee4daf4b9e1a2d1be89939e27c33dc8958861e8c660f",
+      "published_sha256": "45d5e0daf5ac11ab2c840699857d6dabeaaf379a58fa65d52d16f3b0f869c285"
+    },
+    "source_provenance.json": {
+      "execution_sha256": "871f0be3b2afd57b5cb0d369d2e2ce4808468142871ab3e0deb4719dfd4b87da",
+      "published_sha256": "d61664b4a5e49c3c9b196c361b94b021714eeae3134272f424346c21e6220e76"
+    },
+    "source_snapshot/real_data_validation_protocol_v2.md": {
+      "execution_sha256": "34574ab38315bbac3bf6b776b6ca5139cf84bd7b24cb3bc9919a8829104134b0",
+      "published_sha256": "09a97638700772b3c8fd1fc25d2fff3150e61c5067d2cec6d28e4b76beb486ca"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+* -text
+*.png binary
+*.npz binary
+*.zip binary
+*.gz binary
+
+# Preserve source bytes: frozen experiment hashes depend on exact line endings.

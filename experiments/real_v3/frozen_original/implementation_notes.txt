@@ -1,0 +1,42 @@
+Implementation notes
+
+Model selection and numerical computation
+1. RBF CV selects a multiplier c rather than a fixed gamma. Gamma is calculated
+   from each training fold and recalculated from the full outer training set for
+   the final fit. Fold and final median distances are recorded.
+2. Three-fold candidate success, failures of both shrinking attempts, and final
+   refits are recorded separately. Unexpected exceptions remain execution errors
+   rather than being classified as failed candidates.
+3. Preprocessing for the shared-input quantum/RBF comparison, PCA z-score RBF,
+   and full-feature RBF is fitted within training folds. Preprocessing and kernel
+   matrices are reused across candidates within a fold.
+4. Pairwise distances use float64 pdist/cdist rather than an n*n*d temporary
+   array. This numerical path differs from v2, so version differences cannot be
+   interpreted as a causal effect of gamma alone.
+5. NATICUS sensitivity analyses retain original labels and duplicate rows with
+   group-disjoint splits, or use majority labels with tied groups excluded.
+   These are separate data definitions, not additional independent datasets.
+6. Class counts for smaller training sets are rounded directly from the
+   population proportion. All 90 main conditions nevertheless retain the actual
+   v2 training rows (class_count_corrections_vs_v2=[]).
+7. Main-pair failures and auxiliary-model failures are separated. KTA and both
+   constant baselines use identical valid cases. Small BA gaps, zero/missing KTA,
+   common secondary subsets, and coverage rules are fixed in the protocol.
+8. Selected kernels and probe KTA are saved before test prediction and evaluation.
+
+Checks
+- Perturbing validation-fold values leaves training preprocessing and median
+  distances unchanged.
+- Statevectors match the existing CPU implementation bit for bit at 12 scales.
+- Distances and RBF kernels are compared with a separate implementation.
+- Reduced iteration limits exercise retry and failure-recording behavior.
+- Outer/inner group separation and exact class counts pass for all 150 conditions.
+- AST-extracted v2 functions verify outer splits and actual training indices.
+- Balanced accuracy is recomputed from test_predictions.npz.
+- Candidate CV scores reproduce the selections saved before test evaluation.
+
+Interpretation
+This is an implementation correction made with knowledge of the saved v2 results,
+not an independent validation with new seeds. Statistics describe repeated splits
+of fixed datasets. NPU evaluation and new-model or new-hypothesis searches are
+outside this experiment's scope.

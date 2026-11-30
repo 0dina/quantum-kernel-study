@@ -1,0 +1,872 @@
+[
+  {
+    "dataset": "phishing",
+    "split": 0,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9044620911325391
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9044620911325391
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9039823217999622
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9323643410852713
+      }
+    },
+    "delta_kta": 0.011142765334794025,
+    "predicted_sign": 1
+  },
+  {
+    "dataset": "phishing",
+    "split": 0,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.8941070915877116
+      },
+      "rbf": {
+        "C": 0.1,
+        "parameter_id": 2,
+        "cv_ba": 0.8963100535936454
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 3,
+        "cv_ba": 0.8962843334290364
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9368049574121926
+      }
+    },
+    "delta_kta": -0.017155679382456213,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 0,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9189482523492399
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9216164918728889
+      },
+      "rbf_z": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9216253074164552
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9344609438617985
+      }
+    },
+    "delta_kta": -0.0659598338308281,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 1,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9074659671015315
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9077566647759502
+      },
+      "rbf_z": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9077566647759502
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9518458120627717
+      }
+    },
+    "delta_kta": -0.058333599761517585,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 1,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 5,
+        "cv_ba": 0.9043012489233421
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9000663939132932
+      },
+      "rbf_z": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9041816202507418
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9262004737295436
+      }
+    },
+    "delta_kta": -0.06319697399828214,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 1,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 10.0,
+        "parameter_id": 5,
+        "cv_ba": 0.9151565435524756
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9112805745602274
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.91257256422431
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9316996285990994
+      }
+    },
+    "delta_kta": -0.0741618522009061,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 2,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 6,
+        "cv_ba": 0.9110512384193609
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9078582907922103
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.9078582907922103
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.92015503875969
+      }
+    },
+    "delta_kta": -0.07195323240851648,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 2,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9156564025265576
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9156306823619484
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.9175004785146904
+      },
+      "rbf_full": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9382387070533066
+      }
+    },
+    "delta_kta": -0.005182417433088726,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 2,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 5,
+        "cv_ba": 0.9295914836108795
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9305464324930276
+      },
+      "rbf_z": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9295072234153959
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9396569892499572
+      }
+    },
+    "delta_kta": -0.09069915241791157,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 3,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9161916241255437
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9244233314426168
+      },
+      "rbf_z": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9280086027604462
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9201692191340518
+      }
+    },
+    "delta_kta": -0.1368356388871349,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 3,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9224016652311225
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9218035218681213
+      },
+      "rbf_z": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9218035218681213
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9383158675471336
+      }
+    },
+    "delta_kta": -0.16515115151044965,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 3,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.928627719185165
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9323351677864458
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.931043178122363
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9400381077497239
+      }
+    },
+    "delta_kta": -0.16972959580146918,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 4,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 5,
+        "cv_ba": 0.8795778975231613
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9001347135564378
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9004254112308564
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9163074305161656
+      }
+    },
+    "delta_kta": -0.1551170932920733,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 4,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 10.0,
+        "parameter_id": 6,
+        "cv_ba": 0.8785182792611733
+      },
+      "rbf": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.8897615800555077
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.8858598908986505
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9322369365489521
+      }
+    },
+    "delta_kta": -0.07820984470489117,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 4,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 5,
+        "cv_ba": 0.8878154427001969
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.8955007515763422
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 4,
+        "cv_ba": 0.8967839256968584
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9292577230312021
+      }
+    },
+    "delta_kta": -0.09745287700492616,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 5,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 1,
+        "cv_ba": 0.8200723199092456
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 1,
+        "cv_ba": 0.8160072792588391
+      },
+      "rbf_z": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8152368122518435
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9088178294573644
+      }
+    },
+    "delta_kta": -0.015502148043385233,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 5,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9076137668676428
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9037120777107858
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9037120777107858
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.928386687721313
+      }
+    },
+    "delta_kta": -0.1019995184347833,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 5,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 10.0,
+        "parameter_id": 5,
+        "cv_ba": 0.8963136266982223
+      },
+      "rbf": {
+        "C": 0.1,
+        "parameter_id": 2,
+        "cv_ba": 0.8948795632738715
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 1,
+        "cv_ba": 0.8974635426020369
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9301460428049994
+      }
+    },
+    "delta_kta": -0.05706274734579714,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 6,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 4,
+        "cv_ba": 0.8878970504821327
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8887691435053885
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8884784458309699
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9207364341085271
+      }
+    },
+    "delta_kta": -0.2211994688724748,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 6,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9223245047372955
+      },
+      "rbf": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.9244335582352378
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 1,
+        "cv_ba": 0.9223502249019045
+      },
+      "rbf_full": {
+        "C": 0.1,
+        "parameter_id": 1,
+        "cv_ba": 0.9213417551918844
+      }
+    },
+    "delta_kta": -0.21062707506220496,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 6,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9192186640228236
+      },
+      "rbf": {
+        "C": 0.1,
+        "parameter_id": 0,
+        "cv_ba": 0.9179178588151745
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9143701150612946
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9277570304985004
+      }
+    },
+    "delta_kta": 0.03912294338554717,
+    "predicted_sign": 1
+  },
+  {
+    "dataset": "phishing",
+    "split": 7,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.8766614671960674
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8754986764983929
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.8719134051805634
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9048544148232182
+      }
+    },
+    "delta_kta": -0.12774715853024746,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 7,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.8917163125657958
+      },
+      "rbf": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8918616614030052
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.8918616614030052
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.940347760551249
+      }
+    },
+    "delta_kta": -0.12637756567723057,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 7,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.8873137767674755
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 0,
+        "cv_ba": 0.8873804058758262
+      },
+      "rbf_z": {
+        "C": 1000.0,
+        "parameter_id": 0,
+        "cv_ba": 0.888974174147578
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9414231731528565
+      }
+    },
+    "delta_kta": -0.1327833288422836,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 8,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 1.0,
+        "parameter_id": 6,
+        "cv_ba": 0.8717385138967669
+      },
+      "rbf": {
+        "C": 100.0,
+        "parameter_id": 4,
+        "cv_ba": 0.8834538665154094
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 4,
+        "cv_ba": 0.8807406882208357
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9286916241255435
+      }
+    },
+    "delta_kta": 0.03142846958695389,
+    "predicted_sign": 1
+  },
+  {
+    "dataset": "phishing",
+    "split": 8,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 4,
+        "cv_ba": 0.9108933869269786
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 0,
+        "cv_ba": 0.9146497272466264
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 1,
+        "cv_ba": 0.9145982869174084
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9463752512202125
+      }
+    },
+    "delta_kta": -0.13158057064947837,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 8,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 5,
+        "cv_ba": 0.9051449562380016
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9027206817572372
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 2,
+        "cv_ba": 0.9041811918122872
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9541657338591497
+      }
+    },
+    "delta_kta": -0.06630970148833154,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 9,
+    "n": 250,
+    "selection": {
+      "q": {
+        "C": 100.0,
+        "parameter_id": 5,
+        "cv_ba": 0.8914965021743241
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9034151068254869
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9034151068254869
+      },
+      "rbf_full": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9281102287767063
+      }
+    },
+    "delta_kta": 0.0268760846774313,
+    "predicted_sign": 1
+  },
+  {
+    "dataset": "phishing",
+    "split": 9,
+    "n": 500,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 3,
+        "cv_ba": 0.9240232318882189
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9241685807254282
+      },
+      "rbf_z": {
+        "C": 1.0,
+        "parameter_id": 2,
+        "cv_ba": 0.9222305962293044
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 1,
+        "cv_ba": 0.9384779643985071
+      }
+    },
+    "delta_kta": -0.10018745781841054,
+    "predicted_sign": -1
+  },
+  {
+    "dataset": "phishing",
+    "split": 9,
+    "n": 800,
+    "selection": {
+      "q": {
+        "C": 1000.0,
+        "parameter_id": 5,
+        "cv_ba": 0.9058950974917113
+      },
+      "rbf": {
+        "C": 1.0,
+        "parameter_id": 1,
+        "cv_ba": 0.906325214012696
+      },
+      "rbf_z": {
+        "C": 0.1,
+        "parameter_id": 1,
+        "cv_ba": 0.9076172036767787
+      },
+      "rbf_full": {
+        "C": 10.0,
+        "parameter_id": 0,
+        "cv_ba": 0.930274380718315
+      }
+    },
+    "delta_kta": -0.04969906115369788,
+    "predicted_sign": -1
+  }
+]

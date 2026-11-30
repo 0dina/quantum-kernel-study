@@ -1,0 +1,168 @@
+{
+  "status": "complete",
+  "config": {
+    "version": "7.0.0",
+    "mode": "validation",
+    "master_seed": 20261125110,
+    "repeats": 60,
+    "meta_train_blocks": 30,
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "train_sizes": [
+      250,
+      500,
+      800
+    ],
+    "arms": [
+      "matched"
+    ],
+    "qubits": 4,
+    "reps": 2,
+    "anchors": 24,
+    "calibration_size": 4096,
+    "probe_size": 200,
+    "test_size": 600,
+    "pool_initial": 32768,
+    "pool_max": 524288,
+    "margin_quantiles": [
+      0.15,
+      0.3,
+      0.45,
+      0.6,
+      0.75
+    ],
+    "caliper_gap_fraction": 0.2,
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "q_scales": [
+      0.001953125,
+      0.00390625,
+      0.0078125,
+      0.015625,
+      0.03125,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "rbf_gammas": [
+      0.00390625,
+      0.015625,
+      0.0625,
+      0.25,
+      1.0,
+      4.0,
+      16.0,
+      64.0,
+      256.0
+    ],
+    "cv_folds": 3,
+    "bootstrap": 10000,
+    "n_jobs": 6,
+    "primary": "refit_fixed_method/full_controls/selected_KTA; three shift scenarios",
+    "meta_ridge_alpha": 1.0,
+    "noise": 0.0,
+    "scenarios": [
+      "reference",
+      "teacher_shift",
+      "input_shift",
+      "both_shift"
+    ],
+    "solver_tol": 0.001,
+    "solver_shrinking": false
+  },
+  "rows": 14400,
+  "conditions": 3600,
+  "independent_base_blocks": 60,
+  "independent_test_base_blocks": 30,
+  "primary": [
+    {
+      "scenario": "teacher_shift",
+      "evaluation": "refit_fixed_method",
+      "control": "full_controls",
+      "predictor": "selected_KTA",
+      "base_mse": 0.0007899070393254007,
+      "augmented_mse": 0.0007893151749608553,
+      "relative_mse_reduction": 0.000749283567660054,
+      "improved_blocks": 16,
+      "primary": true,
+      "estimate": 5.918643645455268e-07,
+      "ci95_low": -3.99106015649775e-06,
+      "ci95_high": 4.865107166883726e-06,
+      "simultaneous_low": -5.1188473330418355e-06,
+      "simultaneous_high": 5.696494705275267e-06,
+      "blocks": 30,
+      "supported": false
+    },
+    {
+      "scenario": "input_shift",
+      "evaluation": "refit_fixed_method",
+      "control": "full_controls",
+      "predictor": "selected_KTA",
+      "base_mse": 0.0007710916535048728,
+      "augmented_mse": 0.0007840954600725075,
+      "relative_mse_reduction": -0.016864151632984083,
+      "improved_blocks": 9,
+      "primary": true,
+      "estimate": -1.3003806567634598e-05,
+      "ci95_low": -2.9264734713666604e-05,
+      "ci95_high": 4.34197563678019e-06,
+      "simultaneous_low": -3.284281853695591e-05,
+      "simultaneous_high": 8.301812476415303e-06,
+      "blocks": 30,
+      "supported": false
+    },
+    {
+      "scenario": "both_shift",
+      "evaluation": "refit_fixed_method",
+      "control": "full_controls",
+      "predictor": "selected_KTA",
+      "base_mse": 0.0007265997426813394,
+      "augmented_mse": 0.0007105263761008879,
+      "relative_mse_reduction": 0.022121349122883834,
+      "improved_blocks": 18,
+      "primary": true,
+      "estimate": 1.6073366580451466e-05,
+      "ci95_low": 3.56789557310026e-07,
+      "ci95_high": 3.287630901859766e-05,
+      "simultaneous_low": -2.557016800535936e-06,
+      "simultaneous_high": 3.757785032710381e-05,
+      "blocks": 30,
+      "supported": false
+    }
+  ],
+  "all_three_shifts_supported": false,
+  "supported_scenarios": [],
+  "max_class_deviation": 0.0,
+  "max_matching_caliper_ratio": 0.6856294938975958,
+  "input_novelty": {
+    "new_unique_inputs": 2226588,
+    "prior_overlap": 0,
+    "between_base_block_overlap": 0,
+    "note": "Within-base-block reuse across scenarios/families/nested training sizes is intentional."
+  },
+  "implementation_checks": {
+    "alternate_qiskit_max_error": 1.1102230246251565e-15,
+    "learner_qiskit_max_error": 6.217248937900877e-15,
+    "matern_sklearn_equivalence": "passed",
+    "copula_distribution": "passed",
+    "margin_and_kta": "passed"
+  },
+  "inference": "Additional predictive value conditional on fixed method; not causal, not public-dataset H3.",
+  "multiple_comparisons": "Three planned shift comparisons; each 98.333% percentile block interval, approximate familywise 95%."
+}

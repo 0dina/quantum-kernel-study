@@ -1,0 +1,118 @@
+Real-data validation v3 — corrected implementation
+Date: November 30, 2026 (Asia/Seoul). The UTC time in freeze_manifest.json is the
+actual execution-time freeze timestamp.
+
+Purpose and scope
+This protocol addresses v2 bandwidth calculations outside inner training folds,
+incomplete failure records, and previously unexecuted sensitivity analyses.
+It was written after inspecting v2 results and is neither a public preregistration
+nor an independent replication. The synthetic study is outside its scope.
+The quantum kernel retains complex128 statevectors for a 4-qubit, two-layer,
+linear-entanglement ZZ feature map.
+Training sizes: 250/500/800; probe: 200; test: 600. n=800 is primary.
+Three main datasets × 10 splits × 3 sizes = 90 conditions. Two NATICUS
+sensitivity definitions × 10 splits × 3 sizes = 60 conditions.
+Repeats resample the same fixed data; they are not new population samples or
+independent datasets.
+
+Data definitions
+Main: retain the existing prepared keep_idx; collapse identical float32 feature
+bytes to one row and remove all conflicting-label groups. Preserve SHA256 hashes,
+final row counts, positive-class counts, and exclusion counts.
+NATICUS group: retain all original rows and labels, including duplicates, as a
+row-weighted population. Use feature hashes as groups and create pools with
+StratifiedGroupKFold(5,shuffle=True,random_state=outer_seed).
+Fold 0 is the test pool, fold 1 the probe pool, and folds 2–4 the training pool.
+Sample randomly within each class in each pool. Enforce exact sample and class
+counts, with no feature group crossing pools or inner CV folds. Weighting and
+population differ from the main analysis because original duplicates are retained.
+NATICUS majority: one row per feature group, with the majority label from all
+original rows in that group. Exclude exact ties. Record group counts, excluded
+tied groups and rows, and groups whose label differs from the representative row.
+Do not pool the three definitions as independent-dataset evidence or interpret
+their differences as a counterfactual effect of label correction.
+
+Splits and preprocessing
+Main outer seed=20261127+i, i=0..9. Reuse v2 train800/probe200/test600 splits.
+For smaller n, compute round(n*p) directly from the cleaned population proportion
+p using Python ties-to-even rounding. This replaces rounding again from the
+rounded train800 proportion. Training subsets are nested within each class.
+Main/majority inner CV: StratifiedKFold(3,shuffle=True,random_state=i).
+Group sensitivity inner CV: StratifiedGroupKFold(3,shuffle=True,random_state=i).
+All models use identical splits/folds. Stop if a fold lacks either class or feature
+groups overlap.
+Fit StandardScaler -> PCA(4,random_state=0) -> MinMax only on inner training folds.
+The quantum and primary RBF kernels share the same MinMax input. Additional RBF
+baselines use z-scored PCA scores or z-scored full features.
+Refit final preprocessing on the full outer training set. Only transform probe
+and test data. Keep MinMax clip=False. Preprocessing inputs remain float32;
+kernels use float64/complex128 and distances use float64 pdist/cdist.
+
+Search and convergence
+C={.001,.01,.1,1,10,100,1000}.
+Quantum scale={.001953125,.00390625,.0078125,.015625,.03125,.0625,.125,.25,.5,1,2,4}.
+RBF selects c={.25,.5,1,2,4}; gamma=c/median(pairwise squared distances).
+For every RBF baseline, compute median distances on the corresponding transformed
+inner training data. For final refitting, convert the selected c to gamma using
+the full outer training set. Use all off-diagonal pairs; n<=800, so no distance
+subsampling is needed. Mark RBF candidates unavailable if the median is nonpositive
+or nonfinite.
+SVC(kernel=precomputed,class_weight=balanced,tol=.001,max_iter=1000000).
+Try shrinking=False, then retry once with True after failure. Record fit_status,
+warnings, iterations, and elapsed time for both attempts. If both attempts fail
+to converge in any CV fold, exclude that candidate only. Subsequent unexecuted
+folds are not counted as failed fits.
+Candidate counts: quantum 84 and each RBF 35, for 189 per condition. Equal search
+budgets are not claimed.
+Maximize mean CV balanced accuracy. For ties within 1e-12, retain the first
+candidate in the existing ascending-C, ascending-parameter iteration order.
+If both final refit attempts fail, mark that model unavailable without automatically
+substituting another candidate, as in v2. Unexpected errors stop execution with
+a traceback rather than being hidden as nonconvergence.
+
+KTA and test-evaluation order
+Compute probe kernels for successfully refitted, selected quantum/RBF models
+using final outer-training preprocessing. Subtract the fixed-class-count
+permutation-null mean trace(Kc)/((m-1)*||Kc||F) from centered KTA.
+Denominators <=1e-14, including degenerate kernels, produce missing KTA, not an
+arbitrary direction. The primary rule is exact sign(delta_KTA); exact zero has
+no direction. Do not introduce the 1e-4 threshold into the primary rule.
+First save final selections, actual gamma, preprocessing digests, fold median
+distances, and the KTA sign to predictions_frozen.json. Then transform, predict,
+and score test data, recording the frozen file hash in the result.
+Probe labels are used for KTA only, not CV selection. This analysis has an
+additional label requirement.
+
+Denominators and aggregation
+The primary denominator contains every case with final quantum and RBF test BA.
+Auxiliary-model failures do not remove a case from the primary comparison.
+|BA gap|<.001 has no target direction. Retain it in the primary denominator but
+award no agreement to KTA, always-RBF, or always-quantum.
+Zero or missing KTA also remains in the primary denominator and is not a KTA
+success. Constant baselines are evaluated on those same cases.
+Secondary 1: compare all three methods on |gap|>=.001 and finite, nonzero delta_KTA.
+Secondary 2: compare all three on |gap|>=.001 and |delta_KTA|>=1e-4.
+Report exclusions, the full valid denominator, coverage, and missing/tie reasons
+for each secondary analysis.
+For each data definition and n, report every split, mean, sample standard deviation
+(ddof=1), minimum/maximum, BA, gaps, and agreement counts. Do not attach population
+confidence intervals or binomial significance tests to agreement rates.
+7/10 is exploratory; withhold the marker if fewer than 10 valid cases remain.
+The 2/3 marker applies only to the three main datasets at n=800. Describe whether
+agreement is at least 7/10 and strictly greater than both constant baselines;
+do not interpret it as confirmatory success.
+Report sensitivity definitions separately, considering population changes from
+duplicate/conflicting-label handling. Compare v2 and v3 on identical common cases.
+Because rounding and numerical implementation also change, do not attribute all
+differences to gamma.
+
+Execution and records
+Keep prior code, protocol, and v2 results in source_snapshot. Generate prepared
+data and split files in a new run directory. Before evaluation, pass check_study.py
+and freeze code, protocol, split, and prepared-data hashes.
+First time split0,n800 for each of the five data definitions. Freeze the protocol
+before this pilot and do not change decision rules based on its performance.
+These five pilot conditions are included once in the total of 150 conditions.
+Preserve per-condition progress/failure logs, frozen selections, test predictions,
+and results to support resuming. After completion, recount BA/agreement from saved
+predictions and verify code/split hashes.

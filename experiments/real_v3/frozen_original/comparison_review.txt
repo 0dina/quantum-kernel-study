@@ -1,0 +1,98 @@
+Real-data v3 results and comparison with v2 — November 30, 2026
+
+1. Experiment coverage
+Three main datasets × 10 repeated splits × n=250/500/800 = 90 conditions.
+NATICUS analyses retaining original labels with group-disjoint splits and using
+majority labels each contribute 30 conditions, for 60 sensitivity conditions.
+The total is 150 conditions and 600 final models. Execution wall time, including
+the five timing-pilot conditions, was approximately 6.13 minutes with 3 workers
+and one BLAS thread per worker. Data preparation, editing, and auditing are
+excluded from this timing.
+These are not 150 independent datasets. This is a corrected implementation
+using the same splits as v2.
+
+2. Main analysis at n=800
+Mean quantum-minus-RBF balanced accuracy gap on identical MinMax(PCA4) inputs:
+
+Dataset                 v2 gap       v3 gap        KTA sign agreement, v2 → v3
+Phishing                -0.294       -0.232 pp             8/10 → 7/10
+NATICUSdroid            +0.058       +0.010 pp             5/10 → 5/10
+BODMAS                  -0.892       -0.372 pp             3/10 → 4/10
+
+v3 always-RBF / always-quantum sign agreement:
+Phishing: 6/10 / 2/10; 2/10 performance gaps have no direction.
+NATICUS:  5/10 / 5/10; 0/10 have no direction.
+BODMAS:   5/10 / 4/10; 1/10 has no direction.
+All three rules use the same denominator of 10 valid splits. No rule receives
+credit for a gap without a direction. The secondary denominators after excluding
+small gaps are 8, 10, and 9, respectively. The secondary |delta_KTA|>=1e-4 rule
+excludes no additional n=800 cases.
+Only Phishing meets the exploratory marker of at least 7/10 and strictly more
+agreements than both constant baselines. This is not a confirmatory pass/fail test.
+
+3. NATICUS sensitivity analysis at n=800
+Data definition                 Mean quantum−RBF    KTA / always-RBF / always-Q
+Main: conflicting groups removed      +0.010 pp        5/10 / 5/10 / 5/10
+Original labels, group splits         -0.198 pp        5/10 / 5/10 / 5/10
+Majority labels, ties excluded        +0.097 pp        6/10 / 6/10 / 3/10
+
+Majority voting excludes 16 tied groups containing 82 original rows. In 30 groups,
+the majority label differs from the representative row's original label.
+The original-label analysis retains duplicate rows and is a row-weighted
+population. Data definition, weighting, positive-class proportion, and splits
+change together, so these differences are not a causal effect of conflicting
+labels alone. The sensitivity analyses provide no further evidence that KTA
+consistently outperforms the constant baselines.
+
+4. Separate full-feature RBF baseline
+Mean balanced accuracy at n=800 (%):
+
+Dataset                  4D quantum    Same-input RBF    Full-feature RBF
+Phishing                     90.54             90.77               93.66
+NATICUS                      89.57             89.56               93.79
+BODMAS                       85.24             85.61               93.02
+
+The full-feature baseline uses a different input dimension, so this comparison
+does not isolate a kernel effect. It shows why the PCA4 restriction matters for
+practical performance. The earlier interpretation that full-dimensional inputs
+were disadvantageous cannot be retained. In particular, the previous BODMAS v1
+result used different preprocessing, grids, and splits and is not a matched
+comparison.
+
+5. Execution quality and recounts
+Of 28,350 candidates, 5 were excluded (0.0176%), all for quantum C=1000 CV
+nonconvergence. Each failed with shrinking off and on, giving 10 failed fit
+attempts. There were no unavailable final refits, main pairs, or auxiliary models.
+Checks passed for 600 balanced accuracy values recomputed from saved predictions,
+sign aggregation across 150 conditions, and 600 selections reconstructed from
+candidate CV scores. Execution-time code, prepared-data, split, and source
+snapshot hashes were checked. No feature group crossed an outer or inner fold
+boundary, and exact class counts were verified for every training size.
+Changing validation-fold values left training-fold preprocessing and gamma
+unchanged in the preparation checks.
+
+6. Numerical differences from v2
+The actual training, probe, and test indices are identical to v2 for all 90 main
+conditions. The small-n class-rounding code was corrected, but it changed no
+indices for these datasets. Quantum selections and balanced accuracy match v2
+for all 60 Phishing/NATICUS conditions. BODMAS differs in one n=500 selection;
+the maximum quantum balanced accuracy difference at n=500/n=800 is 0.14535 pp.
+Execution differences include single-thread preprocessing and float64 distance
+calculations, so version differences cannot be attributed solely to gamma.
+Boundary-selection counts for RBF multipliers {0.25,0.5,1,2,4} are in
+postrun_audit.json. A boundary selection does not prove that the optimum lies
+outside the grid. The frozen grid was not changed based on the observed results.
+
+7. Interpretation
+No consistent quantum performance advantage was observed for the tested
+4-qubit, two-layer kernel, three security datasets, and search ranges.
+Stable external validity of KTA-based sign prediction was not established.
+This does not establish quantum/RBF equivalence, the general uselessness of KTA,
+or failure of other qubit counts or encodings. It is compatible with the lack of
+established incremental predictive value in synthetic v7, but the two experiments
+do not test the same hypothesis. No NPU/QPU measurements or new algorithm are
+claimed.
+
+Exact values and split records: summary.json, results.csv, and evidence.zip.
+Reproduction: repository README.md and scripts/run_real.py.
+Implementation details: implementation_notes.txt in the archived study directory.

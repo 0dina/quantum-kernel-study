@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "real_prediction_recounts": 600,
+  "real_conditions_recounted": 150,
+  "synthetic_primary_scenarios_recounted": 3,
+  "synthetic_candidates_counted": 856800,
+  "raw_feature_arrays_excluded": 5,
+  "unchanged_numerical_functions": 28,
+  "portable_prepare_and_freeze": "passed",
+  "portable_pilot_conditions_identical_to_archived_results": 5,
+  "synthetic_full_retraining_this_packaging": "not performed",
+  "secret_pattern_scan": "no matches for configured credential patterns",
+  "manuscripts_modified": false,
+  "archived_artifact_hash_checks": 174,
+  "source_snapshot_hash_checks": 11,
+  "public_text_hash_checks": 5,
+  "numeric_and_binary_artifacts_byte_identical": 23,
+  "python_files_ast_preserved_except_report_text_and_legacy_path": 17,
+  "public_files_scanned": 83,
+  "archive_members_scanned": 3181,
+  "publication_scan_findings": []
+}

@@ -1,0 +1,503 @@
+{
+  "status": "complete",
+  "config": {
+    "version": "7.0.0",
+    "mode": "validation",
+    "master_seed": 20261125110,
+    "repeats": 60,
+    "meta_train_blocks": 30,
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "train_sizes": [
+      250,
+      500,
+      800
+    ],
+    "arms": [
+      "matched"
+    ],
+    "qubits": 4,
+    "reps": 2,
+    "anchors": 24,
+    "calibration_size": 4096,
+    "probe_size": 200,
+    "test_size": 600,
+    "pool_initial": 32768,
+    "pool_max": 524288,
+    "margin_quantiles": [
+      0.15,
+      0.3,
+      0.45,
+      0.6,
+      0.75
+    ],
+    "caliper_gap_fraction": 0.2,
+    "C_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "q_scales": [
+      0.001953125,
+      0.00390625,
+      0.0078125,
+      0.015625,
+      0.03125,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "rbf_gammas": [
+      0.00390625,
+      0.015625,
+      0.0625,
+      0.25,
+      1.0,
+      4.0,
+      16.0,
+      64.0,
+      256.0
+    ],
+    "cv_folds": 3,
+    "bootstrap": 10000,
+    "n_jobs": 6,
+    "primary": "refit_fixed_method/full_controls/selected_KTA; three shift scenarios",
+    "meta_ridge_alpha": 1.0,
+    "noise": 0.0,
+    "scenarios": [
+      "reference",
+      "teacher_shift",
+      "input_shift",
+      "both_shift"
+    ],
+    "solver_tol": 0.001,
+    "solver_shrinking": false
+  },
+  "parameters": {
+    "q": [
+      {
+        "scale": 0.001953125
+      },
+      {
+        "scale": 0.00390625
+      },
+      {
+        "scale": 0.0078125
+      },
+      {
+        "scale": 0.015625
+      },
+      {
+        "scale": 0.03125
+      },
+      {
+        "scale": 0.0625
+      },
+      {
+        "scale": 0.125
+      },
+      {
+        "scale": 0.25
+      },
+      {
+        "scale": 0.5
+      },
+      {
+        "scale": 1.0
+      },
+      {
+        "scale": 2.0
+      },
+      {
+        "scale": 4.0
+      }
+    ],
+    "rbf": [
+      {
+        "gamma": 0.00390625
+      },
+      {
+        "gamma": 0.015625
+      },
+      {
+        "gamma": 0.0625
+      },
+      {
+        "gamma": 0.25
+      },
+      {
+        "gamma": 1.0
+      },
+      {
+        "gamma": 4.0
+      },
+      {
+        "gamma": 16.0
+      },
+      {
+        "gamma": 64.0
+      },
+      {
+        "gamma": 256.0
+      }
+    ],
+    "linear": [
+      {}
+    ],
+    "poly": [
+      {
+        "degree": 2,
+        "gamma": 0.0625,
+        "coef0": 0.0
+      },
+      {
+        "degree": 2,
+        "gamma": 0.0625,
+        "coef0": 1.0
+      },
+      {
+        "degree": 2,
+        "gamma": 0.25,
+        "coef0": 0.0
+      },
+      {
+        "degree": 2,
+        "gamma": 0.25,
+        "coef0": 1.0
+      },
+      {
+        "degree": 2,
+        "gamma": 1.0,
+        "coef0": 0.0
+      },
+      {
+        "degree": 2,
+        "gamma": 1.0,
+        "coef0": 1.0
+      },
+      {
+        "degree": 3,
+        "gamma": 0.0625,
+        "coef0": 0.0
+      },
+      {
+        "degree": 3,
+        "gamma": 0.0625,
+        "coef0": 1.0
+      },
+      {
+        "degree": 3,
+        "gamma": 0.25,
+        "coef0": 0.0
+      },
+      {
+        "degree": 3,
+        "gamma": 0.25,
+        "coef0": 1.0
+      },
+      {
+        "degree": 3,
+        "gamma": 1.0,
+        "coef0": 0.0
+      },
+      {
+        "degree": 3,
+        "gamma": 1.0,
+        "coef0": 1.0
+      }
+    ]
+  },
+  "streams": {
+    "anchors": 101,
+    "weights": 102,
+    "calibration": 103,
+    "train": 104,
+    "probe": 105,
+    "test": 106,
+    "cv": 107,
+    "checks": 108,
+    "bootstrap": 109
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "qiskit": "2.6.2",
+    "joblib": "1.6.0"
+  },
+  "excluded_runs": [
+    {
+      "run": "20261123T044837_337990Z_pilot_8df9015cc8",
+      "master_seed": 20261123
+    },
+    {
+      "run": "20261123T044403_435552Z_smoke_f55d6db193",
+      "master_seed": 20261123
+    },
+    {
+      "run": "20261123T051614_823734Z_validation_4df738ec99",
+      "master_seed": 2026112302
+    },
+    {
+      "run": "20261123T051352_305864Z_smoke_56195d5d5c",
+      "master_seed": 2026112303
+    },
+    {
+      "run": "20261123T054505_835807Z_validation_47b82613f2",
+      "master_seed": 2026112305
+    },
+    {
+      "run": "20261123T054144_711772Z_smoke_b58b8bad1b",
+      "master_seed": 2026112306
+    },
+    {
+      "run": "20261123T064903_062461Z_smoke_2efc0b2a48",
+      "master_seed": 2026112321
+    },
+    {
+      "run": "20261123T065138_145623Z_validation_fca81fccf8",
+      "master_seed": 2026112320
+    },
+    {
+      "run": "20261123T082746_692185Z_smoke_0238786bf3",
+      "master_seed": 2026112331
+    }
+  ],
+  "excluded_master_seeds": [
+    20261123,
+    2026112302,
+    2026112303,
+    2026112305,
+    2026112306,
+    2026112320,
+    2026112321,
+    2026112330,
+    2026112331,
+    20261125100,
+    20261125101,
+    20261125102,
+    20261125103,
+    20261125104
+  ],
+  "prior_source_hashes": {
+    "historical_runs/quantum_kernel_study_v2/results/20261123T044837_337990Z_pilot_8df9015cc8/manifest.json": "b98b4291b87db68e267d4f73504693a037d0820b3163c65a0e50b91156ecce96",
+    "historical_runs/quantum_kernel_study_v2/validation_runs/20261123T044403_435552Z_smoke_f55d6db193/manifest.json": "419b2728821bd22078642405f8947519cdd0ff0f757769d16a4c9275050f0f19",
+    "historical_runs/quantum_kernel_study_v3/results/20261123T051614_823734Z_validation_4df738ec99/manifest.json": "56865f6f6ea89610f4422457e8bef764e5c8bbf7a255f0b91b51bb196d03cde7",
+    "historical_runs/quantum_kernel_study_v3/smoke_results/20261123T051352_305864Z_smoke_56195d5d5c/manifest.json": "b8b2199d823031652cd3f0da31a3806a785ad95e230bcfa2442d5ecd8e47d2ba",
+    "historical_runs/quantum_kernel_study_v4/results/20261123T054505_835807Z_validation_47b82613f2/manifest.json": "52eaee2694d53144a628c3325f503a3433337778e3ef78af99dd88211a4e239a",
+    "historical_runs/quantum_kernel_study_v4/smoke_results/20261123T054144_711772Z_smoke_b58b8bad1b/manifest.json": "e036f2df4f7c14878c8ab813b6f008ac78f8188df74573ebcbe41652a3ca5f43",
+    "historical_runs/quantum_kernel_study_v5/smoke_results/20261123T064903_062461Z_smoke_2efc0b2a48/manifest.json": "577ade17d3ecbec0a0088fd6e0880db055d053a51c73caac4f89caef357b013b",
+    "historical_runs/quantum_kernel_study_v5/results/20261123T065138_145623Z_validation_fca81fccf8/manifest.json": "8cbdd20ba4a19e12a3d769bd9ea09f5f0348d1c56ef957bb78cfa8b4df91ae3d",
+    "historical_runs/quantum_kernel_study_v6/smoke_results/20261123T082746_692185Z_smoke_0238786bf3/manifest.json": "60f49ad0fbb181eea72e6bca2af9761129f58148a3cad1feb1ceec7e5a9295f0"
+  },
+  "protocol_locked_before_sampling": true,
+  "inference": "Fixed-method refit primary; frozen v5 coefficients secondary; independent base blocks",
+  "margin": "Absolute teacher score divided by coefficient RKHS norm in common Q+RBF direct-sum feature space.",
+  "primary": "refit_fixed_method/full_controls/selected_KTA; three shift scenarios",
+  "primary_success_rule": "All three changed scenarios have a positive Bonferroni 98.333% block interval lower bound",
+  "v5_model_sha256": "3d62dcf92e0d0108bcd30e2ea1d96fc2312307ed5046c465f5d9c4053d2f5303",
+  "scenario_definitions": {
+    "reference": "Original ZZ/RBF teachers and independent uniform input",
+    "teacher_shift": "RY-RZ-CZ ring teacher and Matern 3/2 teacher",
+    "input_shift": "Original teachers with Gaussian-copula uniform marginals, latent rho .6",
+    "both_shift": "Both changes"
+  },
+  "stage": "main",
+  "solver_tol": 0.001,
+  "solver_shrinking": false,
+  "sufficiency_scope": "Main 4-qubit/2-layer result; architecture preflight is development only",
+  "source_sha256": "8a597af83f53f5c170a612f1a873089042aaf35342fcca763c709d921f9ff14b",
+  "secondary_transfer_limit": "v5 frozen coefficients are extrapolated to larger n and expanded tuning ranges; not the primary result",
+  "solver_candidates_total": 856800,
+  "solver_unavailable_candidates": 11558,
+  "solver_unavailable_by_C": {
+    "100.0": 640,
+    "1000.0": 10918
+  },
+  "solver_unavailable_policy": "Unavailable candidates are recorded with all_converged=False and excluded from selection; the selected C is always a converged candidate.",
+  "rows_skipped_total": 0,
+  "refit_fallback_rows": 90,
+  "refit_policy": "The final refit retries the same C with the opposite shrinking setting (same objective). If that fails, the next-best converged CV candidate is used and the row is flagged refit_fallback=True. If every converged candidate fails to refit, the condition is written to skipped_conditions.csv instead of aborting the run.",
+  "summary": {
+    "status": "complete",
+    "config": {
+      "version": "7.0.0",
+      "mode": "validation",
+      "master_seed": 20261125110,
+      "repeats": 60,
+      "meta_train_blocks": 30,
+      "alphas": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "train_sizes": [
+        250,
+        500,
+        800
+      ],
+      "arms": [
+        "matched"
+      ],
+      "qubits": 4,
+      "reps": 2,
+      "anchors": 24,
+      "calibration_size": 4096,
+      "probe_size": 200,
+      "test_size": 600,
+      "pool_initial": 32768,
+      "pool_max": 524288,
+      "margin_quantiles": [
+        0.15,
+        0.3,
+        0.45,
+        0.6,
+        0.75
+      ],
+      "caliper_gap_fraction": 0.2,
+      "C_grid": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "q_scales": [
+        0.001953125,
+        0.00390625,
+        0.0078125,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "rbf_gammas": [
+        0.00390625,
+        0.015625,
+        0.0625,
+        0.25,
+        1.0,
+        4.0,
+        16.0,
+        64.0,
+        256.0
+      ],
+      "cv_folds": 3,
+      "bootstrap": 10000,
+      "n_jobs": 6,
+      "primary": "refit_fixed_method/full_controls/selected_KTA; three shift scenarios",
+      "meta_ridge_alpha": 1.0,
+      "noise": 0.0,
+      "scenarios": [
+        "reference",
+        "teacher_shift",
+        "input_shift",
+        "both_shift"
+      ],
+      "solver_tol": 0.001,
+      "solver_shrinking": false
+    },
+    "rows": 14400,
+    "conditions": 3600,
+    "independent_base_blocks": 60,
+    "independent_test_base_blocks": 30,
+    "primary": [
+      {
+        "scenario": "teacher_shift",
+        "evaluation": "refit_fixed_method",
+        "control": "full_controls",
+        "predictor": "selected_KTA",
+        "base_mse": 0.0007899070393254007,
+        "augmented_mse": 0.0007893151749608553,
+        "relative_mse_reduction": 0.000749283567660054,
+        "improved_blocks": 16,
+        "primary": true,
+        "estimate": 5.918643645455268e-07,
+        "ci95_low": -3.99106015649775e-06,
+        "ci95_high": 4.865107166883726e-06,
+        "simultaneous_low": -5.1188473330418355e-06,
+        "simultaneous_high": 5.696494705275267e-06,
+        "blocks": 30,
+        "supported": false
+      },
+      {
+        "scenario": "input_shift",
+        "evaluation": "refit_fixed_method",
+        "control": "full_controls",
+        "predictor": "selected_KTA",
+        "base_mse": 0.0007710916535048728,
+        "augmented_mse": 0.0007840954600725075,
+        "relative_mse_reduction": -0.016864151632984083,
+        "improved_blocks": 9,
+        "primary": true,
+        "estimate": -1.3003806567634598e-05,
+        "ci95_low": -2.9264734713666604e-05,
+        "ci95_high": 4.34197563678019e-06,
+        "simultaneous_low": -3.284281853695591e-05,
+        "simultaneous_high": 8.301812476415303e-06,
+        "blocks": 30,
+        "supported": false
+      },
+      {
+        "scenario": "both_shift",
+        "evaluation": "refit_fixed_method",
+        "control": "full_controls",
+        "predictor": "selected_KTA",
+        "base_mse": 0.0007265997426813394,
+        "augmented_mse": 0.0007105263761008879,
+        "relative_mse_reduction": 0.022121349122883834,
+        "improved_blocks": 18,
+        "primary": true,
+        "estimate": 1.6073366580451466e-05,
+        "ci95_low": 3.56789557310026e-07,
+        "ci95_high": 3.287630901859766e-05,
+        "simultaneous_low": -2.557016800535936e-06,
+        "simultaneous_high": 3.757785032710381e-05,
+        "blocks": 30,
+        "supported": false
+      }
+    ],
+    "all_three_shifts_supported": false,
+    "supported_scenarios": [],
+    "max_class_deviation": 0.0,
+    "max_matching_caliper_ratio": 0.6856294938975958,
+    "input_novelty": {
+      "new_unique_inputs": 2226588,
+      "prior_overlap": 0,
+      "between_base_block_overlap": 0,
+      "note": "Within-base-block reuse across scenarios/families/nested training sizes is intentional."
+    },
+    "implementation_checks": {
+      "alternate_qiskit_max_error": 1.1102230246251565e-15,
+      "learner_qiskit_max_error": 6.217248937900877e-15,
+      "matern_sklearn_equivalence": "passed",
+      "copula_distribution": "passed",
+      "margin_and_kta": "passed"
+    },
+    "inference": "Additional predictive value conditional on fixed method; not causal, not public-dataset H3.",
+    "multiple_comparisons": "Three planned shift comparisons; each 98.333% percentile block interval, approximate familywise 95%."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "new_unique_inputs": 2226588,
+  "prior_overlap": 0,
+  "between_base_block_overlap": 0,
+  "note": "Within-base-block reuse across scenarios/families/nested training sizes is intentional."
+}

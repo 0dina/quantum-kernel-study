@@ -1,0 +1,7 @@
+{
+  "alternate_qiskit_max_error": 1.1102230246251565e-15,
+  "learner_qiskit_max_error": 6.217248937900877e-15,
+  "matern_sklearn_equivalence": "passed",
+  "copula_distribution": "passed",
+  "margin_and_kta": "passed"
+}

@@ -1,0 +1,15 @@
+Real-data v3 results
+Completed conditions: 150/150. Descriptive statistics over repeated splits; not a confirmatory test.
+
+Primary analysis at n=800 (gap in percentage points, quantum minus RBF):
+phishing: valid 10/10; KTA 7, always-RBF 6, always-Q 2; gap {'mean': -0.23192436040044506, 'sd': 0.688213644891508, 'min': -1.1957730812013456, 'max': 1.268075639599564}; gap without direction 2
+naticus: valid 10/10; KTA 5, always-RBF 5, always-Q 5; gap {'mean': 0.010302197802197766, 'sd': 1.1644553003537472, 'min': -1.457025117739419, 'max': 2.2664835164835306}; gap without direction 0
+bodmas: valid 10/10; KTA 4, always-RBF 5, always-Q 4; gap {'mean': -0.3720021802325568, 'sd': 2.5797076784871797, 'min': -5.373364825581406, 'max': 4.024345930232565}; gap without direction 1
+naticus_group: valid 10/10; KTA 5, always-RBF 5, always-Q 5; gap {'mean': -0.1982244247158283, 'sd': 1.5445857866127937, 'min': -3.98448871654129, 'max': 1.997799975555281}; gap without direction 0
+naticus_majority: valid 10/10; KTA 6, always-RBF 6, always-Q 3; gap {'mean': 0.09713500784929274, 'sd': 1.1141738012166198, 'min': -0.9762558869701787, 'max': 2.3449764521193073}; gap without direction 1
+
+Execution quality:
+{"candidates": 28350, "censored_candidates": 5, "failed_fit_attempts": 10, "refit_unavailable": 0, "pair_unavailable": 0}
+{"frozen_file_hashes_match": true, "test_predictions_recounted": 600, "condition_aggregations_passed": 150, "selection_recounts_passed": 600}
+
+Scope: CPU simulation of a 4-qubit, two-layer kernel within the tested search ranges. Repeated splits of fixed public datasets. This corrected implementation reuses v2 splits and is not an independent replication. NATICUS sensitivities are reported separately because population, weighting, and label definitions differ. These results do not establish quantum advantage, model equivalence, the general uselessness of KTA, or NPU performance.

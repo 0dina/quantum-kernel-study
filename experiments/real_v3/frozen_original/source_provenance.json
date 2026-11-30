@@ -1,0 +1,74 @@
+{
+  "created": "2026-11-30T01:48:21.313579+00:00",
+  "snapshots": [
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/real_data_experiment_v2.py",
+      "snapshot": "source_snapshot\\real_data_experiment_v2.py",
+      "sha256": "fc35b79e0f7a34a20f0e37d7da9849932692fd5a52227f5f324e5ef989fa3e5e"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/cpu_backend.py",
+      "snapshot": "source_snapshot\\cpu_backend.py",
+      "sha256": "7c194c5e60bf7aaff4da6fe28fc3d6177641620c0c0e927ff3846fdecdc9de3e"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/stats_real.json",
+      "snapshot": "source_snapshot\\stats_real.json",
+      "sha256": "2f8971451e28fd68b04be2c2dbfddb58e430d01319e0d9861ca687c50017b54c"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/SOURCES.json",
+      "snapshot": "source_snapshot\\SOURCES.json",
+      "sha256": "1e7351d602a8a39289e9637f55204f8060a62460d3d22b56a1fce968be97dd77"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/real_data_validation_protocol_v2.md",
+      "snapshot": "source_snapshot\\real_data_validation_protocol_v2.md",
+      "sha256": "34574ab38315bbac3bf6b776b6ca5139cf84bd7b24cb3bc9919a8829104134b0"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/phishing/results.csv",
+      "snapshot": "source_snapshot\\runs_v2\\phishing\\results.csv",
+      "sha256": "48e9d6f33c33bf1d424bb7d39225a8ae5a8d685db7a47d34bebcaf16d8a0faa1"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/phishing/predictions_frozen.json",
+      "snapshot": "source_snapshot\\runs_v2\\phishing\\predictions_frozen.json",
+      "sha256": "71babf295acfcf154056373855ad28983ee1869c8e4efdc92285e4c580a2c540"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/naticus/results.csv",
+      "snapshot": "source_snapshot\\runs_v2\\naticus\\results.csv",
+      "sha256": "fa74c665716e2d95c258fe6b186b8db506337ae8544d9f143c2952021603df6f"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/naticus/predictions_frozen.json",
+      "snapshot": "source_snapshot\\runs_v2\\naticus\\predictions_frozen.json",
+      "sha256": "a167f332ae86a0144f93ad051ac08563c8b68451d2c1621be7144d62475db684"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/bodmas/results.csv",
+      "snapshot": "source_snapshot\\runs_v2\\bodmas\\results.csv",
+      "sha256": "8b5519e383fb4ca76e36935967550dad3838600058cc1004b758a9fdf364ea1b"
+    },
+    {
+      "source": "experiments/real_v3/frozen_original/source_snapshot/runs_v2/bodmas/predictions_frozen.json",
+      "snapshot": "source_snapshot\\runs_v2\\bodmas\\predictions_frozen.json",
+      "sha256": "ae2d0b7a534188f4e0d4a1bfcca45fa90b9706975212cf0405fd88764864d03b"
+    }
+  ],
+  "raw_files": [
+    {
+      "path": "data/real/phishing/Training Dataset.arff",
+      "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6"
+    },
+    {
+      "path": "data/real/naticus/data.csv",
+      "sha256": "5764687009af15605f46941902d6a1c4c1a07618dfefb94a0275edb4869780ba"
+    },
+    {
+      "path": "data/real/bodmas/bodmas.npz",
+      "sha256": "0a833e46c22c096920c8068d4fb54b868067777c277c0a6eecf527c98d7e5a9e"
+    }
+  ]
+}

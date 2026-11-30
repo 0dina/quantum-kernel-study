@@ -1,0 +1,147 @@
+{
+  "phishing": {
+    "rows": 5721,
+    "features": 30,
+    "positive": 2766,
+    "unique_feature_groups": 5721,
+    "class_counts": {
+      "250": {
+        "positive": 121,
+        "negative": 129
+      },
+      "500": {
+        "positive": 242,
+        "negative": 258
+      },
+      "800": {
+        "positive": 387,
+        "negative": 413
+      },
+      "200": {
+        "positive": 97,
+        "negative": 103
+      },
+      "600": {
+        "positive": 290,
+        "negative": 310
+      }
+    }
+  },
+  "naticus": {
+    "rows": 7299,
+    "features": 86,
+    "positive": 2528,
+    "unique_feature_groups": 7299,
+    "class_counts": {
+      "250": {
+        "positive": 87,
+        "negative": 163
+      },
+      "500": {
+        "positive": 173,
+        "negative": 327
+      },
+      "800": {
+        "positive": 277,
+        "negative": 523
+      },
+      "200": {
+        "positive": 69,
+        "negative": 131
+      },
+      "600": {
+        "positive": 208,
+        "negative": 392
+      }
+    }
+  },
+  "naticus_group": {
+    "rows": 29332,
+    "features": 86,
+    "positive": 14700,
+    "unique_feature_groups": 7395,
+    "class_counts": {
+      "250": {
+        "positive": 125,
+        "negative": 125
+      },
+      "500": {
+        "positive": 251,
+        "negative": 249
+      },
+      "800": {
+        "positive": 401,
+        "negative": 399
+      },
+      "200": {
+        "positive": 100,
+        "negative": 100
+      },
+      "600": {
+        "positive": 301,
+        "negative": 299
+      }
+    },
+    "population": "all original rows and labels; row weighted"
+  },
+  "naticus_majority": {
+    "rows": 7379,
+    "features": 86,
+    "positive": 2558,
+    "unique_feature_groups": 7379,
+    "class_counts": {
+      "250": {
+        "positive": 87,
+        "negative": 163
+      },
+      "500": {
+        "positive": 173,
+        "negative": 327
+      },
+      "800": {
+        "positive": 277,
+        "negative": 523
+      },
+      "200": {
+        "positive": 69,
+        "negative": 131
+      },
+      "600": {
+        "positive": 208,
+        "negative": 392
+      }
+    },
+    "population": "one feature group, majority label; ties excluded",
+    "tie_groups_excluded": 16,
+    "tie_rows_excluded": 82,
+    "rows_relabelled_vs_representative": 30
+  },
+  "bodmas": {
+    "rows": 134428,
+    "features": 2381,
+    "positive": 57290,
+    "unique_feature_groups": 134428,
+    "class_counts": {
+      "250": {
+        "positive": 107,
+        "negative": 143
+      },
+      "500": {
+        "positive": 213,
+        "negative": 287
+      },
+      "800": {
+        "positive": 341,
+        "negative": 459
+      },
+      "200": {
+        "positive": 85,
+        "negative": 115
+      },
+      "600": {
+        "positive": 256,
+        "negative": 344
+      }
+    }
+  }
+}

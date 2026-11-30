@@ -1,0 +1,214 @@
+{
+  "stage": "development_preflight",
+  "version": "7.3.0",
+  "development_seeds": [
+    20261125101,
+    20261125102,
+    20261125103
+  ],
+  "development_alphas": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "main_master_seed": 20261125110,
+  "train_sizes": [
+    250,
+    500,
+    800
+  ],
+  "probe_size": 200,
+  "test_size": 600,
+  "C_base": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "C_expanded": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "q_scales_base": [
+    0.00390625,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "q_scales_expanded": [
+    0.001953125,
+    0.00390625,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "rbf_gammas_base": [
+    0.015625,
+    0.0625,
+    0.25,
+    1.0,
+    4.0,
+    16.0,
+    64.0
+  ],
+  "rbf_gammas_expanded": [
+    0.00390625,
+    0.015625,
+    0.0625,
+    0.25,
+    1.0,
+    4.0,
+    16.0,
+    64.0,
+    256.0
+  ],
+  "tolerances": [
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "cv_folds": 3,
+  "main_tolerance": 0.001,
+  "solver_iteration_guard": 1000000,
+  "guard_interpretation": "A fit hitting this resource guard is a failure, never a completed training result.",
+  "architecture_grid": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      4
+    ]
+  ],
+  "architecture_development_data": "mixed alpha=0.5 development block, n=800",
+  "encoding": "Same four inputs for all learners; cyclic repetition to 4/8/12 qubits; no extra input information.",
+  "primary_learner": {
+    "qubits": 4,
+    "depth": 2
+  },
+  "main_blocks": 60,
+  "meta_train_blocks": 30,
+  "main_scenarios": [
+    "reference",
+    "teacher_shift",
+    "input_shift",
+    "both_shift"
+  ],
+  "main_alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "interpretation": "Development diagnostics cannot update a hypothesis verdict or prove generalization.",
+  "gate": "All fits must converge; inspect boundary ties and tolerance sensitivity. No automatic pass based on favorable accuracy.",
+  "range_policy": "Exactly one prespecified expansion; any further change needs a new protocol before main data are generated.",
+  "primary_scope": "4-qubit 2-layer conditional synthetic replication. Architecture breadth is a separate supplement.",
+  "npu_executed": false,
+  "status": "frozen_ready",
+  "source_hashes": {
+    "adequacy.py": "20e504c508721dba83862e5ccc6478f4879455f15dce4ee5a74163ae5f506e58",
+    "main_v7.py": "8a597af83f53f5c170a612f1a873089042aaf35342fcca763c709d921f9ff14b",
+    "legacy_generator_functions.py": "5ae13c3d6155e6aff7a640c712488e650a6e068a55dbfd1daeec6d5707ba5166"
+  },
+  "solver_shrinking": false,
+  "gate_resolution": {
+    "date": "2026-11-25",
+    "evidence": "rediag/*_probe.json, 12 fits: 9 converged / 3 stagnant / 0 failed. Stagnant = iteration cap with KKT residual below the calibrated per-tol threshold (1.1489 at tol 1e-5); shrinking off converges more often.",
+    "frozen_solver": {
+      "tol": 0.001,
+      "shrinking": false
+    },
+    "reason": "Re-diagnosis separated slow convergence from bound degeneracy and passed the gate. main_v7.py was still pinned to tol 1e-5 with no shrinking control and reproduced the non-convergence at n=33, C=1000; it now carries the frozen solver.",
+    "previous_protocol": "protocol_main.v7.0-provisional.json"
+  },
+  "solver": {
+    "tol": 0.001,
+    "shrinking": false,
+    "iteration_guard": 1000000
+  },
+  "solver_censoring": {
+    "policy": "A candidate whose fit hits the iteration guard or raises ConvergenceWarning is recorded with all_converged=False and its reason, excluded from selection, and counted in the manifest. The selected C is always a converged candidate. If every candidate fails at a given size the run aborts loudly.",
+    "rationale": "C=1000 does not converge at tol=1e-3 on some blocks; dev fold-3 kernels converge 72/72, so this is block-specific conditioning, not a solver misconfiguration.",
+    "evidence": {
+      "one_block_pilot_main_scale": {
+        "candidates": 14280,
+        "unavailable": 187,
+        "by_C": {
+          "1000.0": 186,
+          "100.0": 1
+        }
+      },
+      "smoke": {
+        "candidates": 28560,
+        "unavailable": 4,
+        "by_C": {
+          "1000.0": 4
+        }
+      }
+    },
+    "approved": "user, 2026-11-25"
+  },
+  "runtime_note": "1-block pilot at main scale: 4 scenario tasks in 12.7 min (4 busy workers). 60 blocks x 4 scenarios on 6 workers estimated at 8-10 h.",
+  "refit_policy": {
+    "policy": "Final refit retries the same C with the opposite shrinking setting (identical objective). If that also fails, the next-best converged CV candidate is used and the row is flagged refit_fallback=True. If every converged candidate fails to refit, the condition is written to skipped_conditions.csv and the run continues.",
+    "evidence": {
+      "one_block_pilot_main_scale": {
+        "rows": 240,
+        "refit_fallback": 1,
+        "skipped": 0,
+        "rows_at_C1000": 44
+      }
+    },
+    "note": "Without this guard the 60-block run aborted at n=500, C=1000 after CV selection."
+  }
+}

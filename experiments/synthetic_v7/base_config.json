@@ -1,0 +1,78 @@
+{
+  "version": "6.0.0",
+  "mode": "validation",
+  "master_seed": 2026112330,
+  "repeats": 60,
+  "meta_train_blocks": 30,
+  "alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "train_sizes": [
+    20,
+    50,
+    100
+  ],
+  "arms": [
+    "matched"
+  ],
+  "qubits": 4,
+  "reps": 2,
+  "anchors": 24,
+  "calibration_size": 4096,
+  "probe_size": 200,
+  "test_size": 600,
+  "pool_initial": 32768,
+  "pool_max": 524288,
+  "margin_quantiles": [
+    0.15,
+    0.3,
+    0.45,
+    0.6,
+    0.75
+  ],
+  "caliper_gap_fraction": 0.2,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "q_scales": [
+    0.00390625,
+    0.0078125,
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "rbf_gammas": [
+    0.015625,
+    0.0625,
+    0.25,
+    1.0,
+    4.0,
+    16.0,
+    64.0
+  ],
+  "cv_folds": 3,
+  "bootstrap": 10000,
+  "n_jobs": 6,
+  "primary": "refit_fixed_method/full_controls/selected_KTA; three shift scenarios",
+  "meta_ridge_alpha": 1.0,
+  "noise": 0.0,
+  "scenarios": [
+    "reference",
+    "teacher_shift",
+    "input_shift",
+    "both_shift"
+  ]
+}

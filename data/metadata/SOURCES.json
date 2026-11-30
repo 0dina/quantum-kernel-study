@@ -1,0 +1,33 @@
+{
+  "retrieved": "2026-11-26",
+  "datasets": {
+    "phishing": {
+      "source": "UCI ML Repository, dataset 327 (Phishing Websites)",
+      "url": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+      "archive": "data/real/phishing_websites.zip",
+      "sha256": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940",
+      "license": "CC BY 4.0 (UCI page)",
+      "notes": "UCI archive contains ARFF only ('Training Dataset.arff'); label column 'Result' (1 phishing, -1 legitimate)."
+    },
+    "naticus": {
+      "source": "UCI ML Repository, dataset 722 (NATICUSdroid Android Permissions)",
+      "url": "https://archive.ics.uci.edu/dataset/722/naticusdroid+android+permissions+dataset",
+      "archive": "data/real/naticusdroid_android_permissions_dataset.zip",
+      "sha256": "8d1a47a3a307bf68c3b0a51d58e146eddef941b4e403aeafce03a61fe96cbc82",
+      "license": "CC BY 4.0 (UCI page)",
+      "notes": "Archive member data.csv: 86 binary permission features + 'Result'."
+    },
+    "bodmas": {
+      "source": "BODMAS (Blue Hexagon Open Dataset for Malware AnalysiS), UIUC",
+      "url": "https://whyisyoung.github.io/BODMAS/",
+      "archive": "data/real/bodmas/bodmas.npz",
+      "sha256": "0a833e46c22c096920c8068d4fb54b868067777c277c0a6eecf527c98d7e5a9e",
+      "metadata": "data/real/bodmas/bodmas_metadata.csv",
+      "metadata_sha256": "5f1dc793cac4a540ef9e0c40fd7897142095621790d3c6f2d6637971806f4c50",
+      "license": "Research use; feature vectors are public, original binaries require author approval",
+      "citation": "Yang et al., BODMAS, Deep Learning and Security Workshop 2021",
+      "notes": "Only feature vectors and labels are used here; no binaries."
+    }
+  },
+  "dedup_policy": "Exact duplicate feature vectors (float32 bytes) collapse to the first occurrence; groups with conflicting labels are removed entirely. Counts in data/real/stats_real.json."
+}
