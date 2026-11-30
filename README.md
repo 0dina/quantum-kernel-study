@@ -1,4 +1,4 @@
-# Quantum Kernel Study
+# Quantum Kernel Research draft
 
 Experiments comparing 4-qubit ZZ quantum kernels with RBF kernels and testing whether kernel–target alignment (KTA) explains their performance differences. The study uses synthetic data and three security datasets: Phishing, NATICUSdroid, and BODMAS.
 
